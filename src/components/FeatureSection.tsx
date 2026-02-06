@@ -1,3 +1,5 @@
+// Static data array containing skills and expertise information
+// Each feature has a number, title, and description for display
 const features = [
   {
     number: '01',
@@ -16,6 +18,11 @@ const features = [
   }
 ];
 
+/**
+ * FeatureSection Component
+ * Displays skills and expertise in a grid layout with hover effects
+ * Features: numbered cards, animated borders, responsive design
+ */
 export default function FeatureSection() {
   return (
     <section className="feature-section min-h-screen py-[10vh] px-[8vw] md:px-[8vw] sm:px-[5vw]">
@@ -23,7 +30,9 @@ export default function FeatureSection() {
         // Skills & Expertise
       </div>
       
+      {/* Responsive grid that auto-adjusts columns based on content width */}
       <div className="feature-grid grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] md:grid-cols-1 gap-12 md:gap-8 mt-20">
+        {/* Map through features array to create individual skill cards */}
         {features.map((feature, index) => (
           <div 
             key={index}
